@@ -7,3 +7,5 @@ output: html_document
 This document describes my first steps with Git and GitHub.
 
 # another line
+
+# another line for Github
